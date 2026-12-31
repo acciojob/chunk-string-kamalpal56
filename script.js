@@ -2,7 +2,7 @@ function stringChop(str, size) {
   // your code here
 	let arr=[];
 	if(str.length==0){
-return arr;}
+return [""];}
 	let count=0;
 	let ans="";
 	for(let i=0; i<str.length; i++){
